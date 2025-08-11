@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Anti Brainrot</title>
+</head>
+<body>
+    <button id="setting-button"><img src="assets/setting-icon.png" class="setting-icon"></button>
+    <div id="setting" class="slide-in">
+        <div class="header">
+            <button id="back-button"><img src="assets/arrow-icon.png" class="arrow-icon"></button>
+            <h1 class="setting-title">Setting</h1>
+        </div>
+        <hr>
+        
+        <div class="add-website-container">
+            <h2>Add website: <input id="new-website" placeholder="Enter URL"></h2>
+            <button id="add-website-btn">Add</button>
+        </div>
+
+        <div class="box">
+            <h3>Facebook</h3>
+            <label class="switch">
+                <input type="checkbox" id="facebook">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>YouTube</h3>
+            <label class="switch">
+                <input type="checkbox" id="youtube">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>Instagram</h3>
+            <label class="switch">
+                <input type="checkbox" id="instagram">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>TikTok</h3>
+            <label class="switch">
+                <input type="checkbox" id="tiktok">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>Snapchat</h3>
+            <label class="switch">
+                <input type="checkbox" id="snapchat">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>X (Formly Twitter)</h3>
+            <label class="switch">
+                <input type="checkbox" id="twitter">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="box">
+            <h3>Reddit</h3>
+            <label class="switch">
+                <input type="checkbox" id="reddit">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+    
+    <!-- Anti Brainrot mode on -->
+    <div class="center">
+        <h1>Number of attempts to access brainrot sites:</h1>
+        <img src="assets/melting-brain.png" class="melting-brain">
+        <div class="number-container">
+            <h1 id="num-of-attempts">#</h1>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

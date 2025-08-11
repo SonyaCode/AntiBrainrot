@@ -1,0 +1,157 @@
+:root {
+    --white: #F7F8F3
+}
+
+body {
+    background-color: var(--white);
+    font-family: "Roboto", serif;
+    height: 1000px;
+    overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+    width: 0;  /* Remove scrollbar space */
+    background: transparent;  /* Optional: just make scrollbar invisible */
+}
+
+.setting-icon {
+    width: 50px;
+}
+
+#setting-button {
+    border: none;
+    float: right;
+    background-color: var(--white);
+}
+
+#setting-button:hover .setting-icon {
+    transform: rotate(30deg);
+    transition: transform 0.5s;
+}
+
+#setting {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--white);
+    position: absolute;
+    z-index: 5;
+}
+
+.slide-in {
+    transform: translateX(100%);
+    transition: transform 1.0s;
+}
+
+.slide-out {
+    transform: translateX(0%);
+    transition: transform 1.0s;
+}
+
+.arrow-icon {
+    width: 50px;
+}
+
+#back-button {
+    border: none;
+    background-color: var(--white);
+    float: left;
+}
+
+#back-button:hover .arrow-icon {
+    filter: invert(0.5);
+}
+
+.melting-brain {
+    width: 400px;
+}
+
+.center {
+    text-align: center;
+}
+
+.number-container {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(187, 187, 187);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+}
+
+.header {
+    display: flex;
+}
+
+.setting-title {
+    margin: auto;
+}
+
+.add-website-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+input {
+    width: 200px;
+    height: 20px;
+    border: 2px solid black;
+}
+
+#add-website-btn {
+    height: 25px;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+
+.box {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-bottom: 1px solid black;
+    box-shadow: 2px 2px 2px rgb(174, 174, 174);
+}
+
+.switch {
+    width: 60px;
+    height: 34px;
+    background-color: #d1dbe4;
+    display: inline;
+    margin: 50px;
+    border-radius: 34px;
+    position: absolute;
+    right: 0;
+}
+
+.switch input {
+    visibility: hidden;
+}
+
+.slider {
+    width: 26px;
+    height: 26px;
+    background-color: #194a7a;
+    position: absolute;
+    cursor: pointer;
+    border-radius: 50%;
+    margin-top: -22px;
+    margin-left: 4px;
+    transition: transform 0.5s;
+}
+
+.switch:has(> input:checked) {
+    background-color: #476f95;
+    transition: background-color 0.5s;
+}
+
+.switch input:checked + .slider {
+    transform: translateX(26px);
+}
+
